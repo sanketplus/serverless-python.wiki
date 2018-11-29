@@ -33,7 +33,7 @@ Let's push code to bitbucket
 git init
 
 # set origin to BitBucket and push the code :: Make sure to use your replace your username
-git remote add origin git@bitbucket.org:<bitbucket-user-name>/serverless-python.git
+git remote add origin https://<bitbucket-user-name>@bitbucket.org/<bitbucket-user-name>/serverless-python.git
 
 git add bitbucket-pipelines.yml zappa_settings.json app.py
 git commit -m "init commit"
