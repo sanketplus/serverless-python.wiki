@@ -4,3 +4,5 @@
     * We will use Bitbucket for hosting our git repo and its CI/CD pipeline.
 3. Python 2.7 with pip
     * Python 3.6 also should ideally work but we will use Python 2.7 on either linux or OSX platform.
+4. Git
+    * That goes without saying :) 
